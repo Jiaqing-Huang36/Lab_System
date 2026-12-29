@@ -1,0 +1,161 @@
+{
+  "properties": [
+    {
+      "identifier": "temperature",
+      "name": "温度",
+      "functionType": "u",
+      "dataType": {
+        "type": "float",
+        "specs": {
+          "min": "-40",
+          "max": "85",
+          "unit": "℃",
+          "step": "0.01"
+        }
+      },
+      "accessMode": "r",
+      "desc": "AHT20温度传感器"
+    },
+    {
+      "identifier": "humidity",
+      "name": "湿度",
+      "functionType": "u",
+      "dataType": {
+        "type": "float",
+        "specs": {
+          "min": "0",
+          "max": "100",
+          "unit": "%RH",
+          "step": "0.01"
+        }
+      },
+      "accessMode": "r",
+      "desc": "AHT20湿度传感器"
+    },
+    {
+      "identifier": "mq2",
+      "name": "MQ2可燃气体传感器",
+      "functionType": "u",
+      "dataType": {
+        "type": "float",
+        "specs": {
+          "min": "0",
+          "max": "10000",
+          "unit": "ppm",
+          "step": "0.01"
+        }
+      },
+      "accessMode": "r",
+      "desc": "主要检测LPG/丙烷/氢气，典型范围300-10000ppm"
+    },
+    {
+      "identifier": "mq3",
+      "name": "MQ3酒精传感器",
+      "functionType": "u",
+      "dataType": {
+        "type": "float",
+        "specs": {
+          "min": "0",
+          "max": "500",
+          "unit": "ppm",
+          "step": "0.01"
+        }
+      },
+      "accessMode": "r",
+      "desc": "主要检测酒精蒸汽，典型范围25-500ppm"
+    },
+    {
+      "identifier": "mq4",
+      "name": "MQ4甲烷传感器",
+      "functionType": "u",
+      "dataType": {
+        "type": "float",
+        "specs": {
+          "min": "0",
+          "max": "10000",
+          "unit": "ppm",
+          "step": "0.01"
+        }
+      },
+      "accessMode": "r",
+      "desc": "主要检测甲烷/天然气"
+    },
+    {
+      "identifier": "mq7",
+      "name": "MQ7一氧化碳传感器",
+      "functionType": "u",
+      "dataType": {
+        "type": "float",
+        "specs": {
+          "min": "0",
+          "max": "2000",
+          "unit": "ppm",
+          "step": "0.01"
+        }
+      },
+      "accessMode": "r",
+      "desc": "主要检测一氧化碳(CO)，典型范围20-2000ppm"
+    },
+    {
+      "identifier": "mq8",
+      "name": "MQ8氢气传感器",
+      "functionType": "u",
+      "dataType": {
+        "type": "float",
+        "specs": {
+          "min": "0",
+          "max": "10000",
+          "unit": "ppm",
+          "step": "0.01"
+        }
+      },
+      "accessMode": "r",
+      "desc": "主要检测氢气，典型范围100-10000ppm"
+    },
+    {
+      "identifier": "door_state",
+      "name": "门状态",
+      "functionType": "u",
+      "dataType": {
+        "type": "enum",
+        "specs": {
+          "0": "关门",
+          "1": "开门"
+        }
+      },
+      "accessMode": "r",
+      "desc": "门状态，0关门，1开门"
+    },
+    {
+      "identifier": "fire_state",
+      "name": "着火状态",
+      "functionType": "u",
+      "dataType": {
+        "type": "enum",
+        "specs": {
+          "0": "无火",
+          "1": "有火"
+        }
+      },
+      "accessMode": "r",
+      "desc": "着火状态，0无火，1有火"
+    },
+    {
+      "identifier": "mq_state",
+      "name": "MQ综合状态",
+      "functionType": "u",
+      "dataType": {
+        "type": "enum",
+        "specs": {
+          "0": "安全",
+          "1": "警告",
+          "2": "危险"
+        }
+      },
+      "accessMode": "r",
+      "desc": "MQ综合风险等级，0安全，1警告，2危险"
+    }
+  ],
+  "events": [],
+  "services": []
+}
